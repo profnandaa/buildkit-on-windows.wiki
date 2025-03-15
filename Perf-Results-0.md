@@ -15,7 +15,7 @@ The script can be found here: [`perf/run.ps1`](https://github.com/profnandaa/bui
 
 Here are some of the preliminary results:
 
-### On Windows 11 (Build 22631.5039)
+### On Windows 11 (Build 22631)
 
 ```
 TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
@@ -27,7 +27,7 @@ TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
 6        15319da0         20938           33278        21259           1019
 ```
 
-### On WS2022 (Build 20348.587)
+### On WS2022 (Build 20348)
 
 ```
 TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
@@ -39,7 +39,7 @@ TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
 6        15319da0         19404           31038        19001          31501
 ```
 
-### On WS2025 (Build 26100.1742)
+### On WS2025 (Build 26100)
 
 ```
 TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
