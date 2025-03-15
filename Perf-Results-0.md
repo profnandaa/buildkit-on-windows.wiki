@@ -22,11 +22,11 @@ Here are some of the preliminary results:
 ```
 TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
 -------- ----     ------------- --------------- ------------ --------------
-0        0ee6da02          4900            4969         5764            649
-1        4b9b6339          7632            7013         7678            589
-2        fe90a42c          6319            5058         1574            835
-4        7b29e2ce          1641            1333          613            519
-6        15319da0         20938           33278        21259           1019
+0        0ee6da02          5839            4836          611            597
+1        4b9b6339          7379            7063          730            619
+2        fe90a42c          6696            5728         1623            614
+4        7b29e2ce          1664            1443          639            519
+6        15319da0         25247           32925         1253           1304
 ```
 
 ### On WS2022 (Build 20348)
