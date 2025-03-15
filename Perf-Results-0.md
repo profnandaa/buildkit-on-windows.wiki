@@ -34,11 +34,11 @@ TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
 ```
 TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
 -------- ----     ------------- --------------- ------------ --------------
-0        0ee6da02          3630            5133          164           1277
-1        4b9b6339          5565            6855          101            665
-2        fe90a42c          3248            4279          667            630
-4        7b29e2ce           634            1545           77            607
-6        15319da0         19404           31038        19001          31501
+0        0ee6da02          3405            4217          114            784
+1        4b9b6339          4904            6205           82            616
+2        fe90a42c          3363            4616          686            651
+4        7b29e2ce           627            1790           99            640
+6        15319da0         18342           32982          480            923
 ```
 
 ### On WS2025 (Build 26100)
