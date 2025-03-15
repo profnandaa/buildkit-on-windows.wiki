@@ -17,7 +17,7 @@ Here are some of the preliminary results:
 
 * _Build time is in **milliseconds**_.
 
-### On Windows 11 (Build 22631)
+### On Win11 (Build 22631)
 
 ```
 TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
