@@ -15,6 +15,8 @@ The script can be found here: [`perf/run.ps1`](https://github.com/profnandaa/bui
 
 Here are some of the preliminary results:
 
+* _Build time is in **milliseconds**_.
+
 ### On Windows 11 (Build 22631)
 
 ```
