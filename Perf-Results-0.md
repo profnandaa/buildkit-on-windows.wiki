@@ -29,6 +29,19 @@ TestCase Hash     DockerNoCache BuildkitNoCache DockerCached BuildkitCached
 6        15319da0         25247           32925         1253           1304
 ```
 
+Adding Buildkit integrated in Docker Engine:
+
+```
+TestCase Hash     DockerNoCache DockerNoCacheNext BuildkitNoCache DockerCached DockerCachedNext BuildkitCached
+-------- ----     ------------- ----------------- --------------- ------------ ---------------- --------------
+0        0ee6da02          7637              6926            4890         6848             2289            676
+1        4b9b6339         10206             11941            6689          455             2279            742
+2        fe90a42c          8670              8022            5477         8092             3266           1676
+4        7b29e2ce          1362              3564            1817         1512             4079           1883
+6        15319da0         48218             43387           35666       220638            78658         103532
+```
+
+
 ### On WS2022 (Build 20348)
 
 ```
